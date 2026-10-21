@@ -1,6 +1,6 @@
 const title = "Hi, I am Yeva Galstyan"
 const description =
-  "A Master's student in Global Software Development at Hochschule Fulda and a working student front-end developer in BASF Ludwigshafen."
+  "Software Engineer at BASF with an MS in Global Software Development and almost 6 years of experience in front-end development across Armenian and German industries. Specialized in modern web technologies such as React, Angular, TypeScript, and Next.js."
 const homeImage = "https://jrjiiflokgzzwuboodhp.supabase.co/storage/v1/object/public/profile-images/prof.jpeg"
 
 const homeConfig= {
