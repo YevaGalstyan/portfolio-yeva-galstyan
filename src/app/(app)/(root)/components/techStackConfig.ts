@@ -1,44 +1,34 @@
 import { TechStackCategory } from "@/types/techStack";
 
-export const categoryOrder = [
-    TechStackCategory.language,
-    TechStackCategory.framework,
-    TechStackCategory.state,
-    TechStackCategory.styling,
-    TechStackCategory.build,
-    TechStackCategory.devtools,
-    TechStackCategory.design,
-    TechStackCategory.data,
-    TechStackCategory.maps,
-    TechStackCategory.http,
+export const techStackSections = [
+    { id: "projectManagement", title: "Project Management" },
+    { id: "methodologies", title: "Methodologies" },
+    { id: "frontend", title: "Frontend" },
+    { id: "tools", title: "Tools" },
 ] as const;
 
-export const categoryFilterOptions = [
-    "Languages",
-    "Frontend",
-    "UI/UX",
-    "Tools",
-] as const;
+export type TechStackSectionId = (typeof techStackSections)[number]["id"];
+export type TechStackSectionTitle = (typeof techStackSections)[number]["title"];
 
-export function mapCategoryToFilter(category: TechStackCategory): typeof categoryFilterOptions[number] {
-    switch (category) {
-        case TechStackCategory.language:
-            return "Languages";
+export const categoryFilterOptions: readonly TechStackSectionTitle[] =
+    techStackSections.map(({ title }) => title);
 
-        case TechStackCategory.framework:
-        case TechStackCategory.http:
-        case TechStackCategory.state:
-        case TechStackCategory.build:
-            return "Frontend";
+const projectManagementTools = new Set(["Jira", "YouTrack"]);
 
-        case TechStackCategory.design:
-        case TechStackCategory.styling:
-            return "UI/UX";
+export function getTechStackSection(
+    name: string,
+    category_name: TechStackCategory,
+): TechStackSectionId {
+    if (projectManagementTools.has(name)) return "projectManagement";
 
-        case TechStackCategory.devtools:
-            return "Tools";
-
+    switch (category_name) {
+        case TechStackCategory.projectManagement:
+            return "projectManagement";
+        case TechStackCategory.methodologies:
+            return "methodologies";
+        case TechStackCategory.frontend:
+            return "frontend";
         default:
-            return "Frontend";
+            return "tools";
     }
 }

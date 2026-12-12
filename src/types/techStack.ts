@@ -1,22 +1,17 @@
 export interface TechStack {
   id: number;
-  name: TechStackEnum;
+  name: string;
   width?: number;
   height?: number;
-  category: TechStackCategory;
+  icon_url?: string | null;
+  category_name: TechStackCategory;
 }
 
 export enum TechStackCategory {
-  framework = "framework",
-  language = "language",
-  state = "state",
-  styling = "styling",
-  build = "build",
-  devtools = "devtools",
-  design = "design",
-  data = "data",
-  maps = "maps",
-  http = "HTTP",
+  projectManagement = "project-management",
+  methodologies = "methodologies",
+  frontend = "front-end",
+  tools = "tools",
 }
 
 export enum TechStackEnum {

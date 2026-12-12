@@ -1,8 +1,8 @@
 import * as React from "react"
 import Link from "next/link"
+import { Linkedin } from "lucide-react"
 
 import { siteConfig } from "@/lib/siteconfig"
-import { Icons } from "./icons/icons"
 import { Button } from "./button"
 import { Tooltip, TooltipContent, TooltipTrigger } from "./tooltip"
 
@@ -12,7 +12,7 @@ export function LinkedInLink() {
       <TooltipTrigger asChild>
         <Button asChild size="sm" variant="ghost" className="h-8 shadow-none">
           <Link href={siteConfig.links.linkedIn} target="_blank" rel="noreferrer">
-            <Icons.linkedIn />
+            <Linkedin />
           </Link>
         </Button>
       </TooltipTrigger>
