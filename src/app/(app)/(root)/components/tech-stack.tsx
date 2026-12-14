@@ -42,15 +42,15 @@ export default function TechStack() {
 
             <div className="container-wrapper section-soft pb-6">
                 {loading ? (
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6">
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 gap-3">
                         {skeletonArray.map((_, i) => (
                             <Skeleton key={i} className="w-full h-24 rounded-lg" />
                         ))}
                     </div>
                 ) : (
                     <TechStackBadges
-                        iconItemClassName="w-28 h-24 bg-accent rounded-lg justify-center"
-                        iconWrapperClassName="flex flex-wrap gap-3"
+                        iconItemClassName="w-full h-24 bg-accent rounded-lg justify-center"
+                        iconWrapperClassName="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 items-center gap-3"
                         techStack={filteredTechStack}
                         addSeparators={false}
                         showNames

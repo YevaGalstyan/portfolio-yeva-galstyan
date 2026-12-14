@@ -20,7 +20,7 @@ interface TechStackBadgesProps {
 export const TechStackBadges: React.FC<TechStackBadgesProps> = ({
   techStack,
   addSeparators = true,
-  iconWrapperClassName = "gap-1",
+  iconWrapperClassName = "flex items-center gap-1",
   iconItemClassName = "",
   showNames = false,
 }) => {
@@ -43,7 +43,7 @@ export const TechStackBadges: React.FC<TechStackBadgesProps> = ({
   });
 
   return (
-    <div className={`flex items-center  ${iconWrapperClassName}`}>
+    <div className={iconWrapperClassName}>
       {visibleTechStack.map(({ name, iconUrl, width, height }, index) => {
         return (
           <div
