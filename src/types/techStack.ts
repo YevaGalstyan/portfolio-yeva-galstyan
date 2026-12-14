@@ -10,6 +10,7 @@ export interface TechStack {
 export enum TechStackCategory {
   projectManagement = "project-management",
   methodologies = "methodologies",
+  automationCiCd = "automationCiCd",
   frontend = "front-end",
   tools = "tools",
 }

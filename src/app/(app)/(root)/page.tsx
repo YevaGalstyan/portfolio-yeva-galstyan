@@ -57,9 +57,6 @@ export default function HomePage() {
           <CurrentPosition />
         </div>
         <div className="container-wrapper section-soft pb-6 gap-5">
-          <RecentProjects />
-        </div>
-        <div className="container-wrapper section-soft pb-6 gap-5">
           <RecentTrainings />
         </div>
         <div className="container-wrapper section-soft pb-6 gap-5">
@@ -67,6 +64,9 @@ export default function HomePage() {
         </div>
          <div className="container-wrapper section-soft pb-6 gap-5">
           <RecentMemberships />
+        </div>
+        <div className="container-wrapper section-soft pb-6 gap-5">
+          <RecentProjects />
         </div>
       </div>
     </div >

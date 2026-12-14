@@ -3,6 +3,7 @@ import { TechStackCategory } from "@/types/techStack";
 export const techStackSections = [
     { id: "projectManagement", title: "Project Management" },
     { id: "methodologies", title: "Methodologies" },
+    { id: "automationCiCd", title: "Automation & CI/CD" },
     { id: "frontend", title: "Frontend" },
     { id: "tools", title: "Tools" },
 ] as const;
@@ -26,6 +27,8 @@ export function getTechStackSection(
             return "projectManagement";
         case TechStackCategory.methodologies:
             return "methodologies";
+        case TechStackCategory.automationCiCd:
+            return "automationCiCd";
         case TechStackCategory.frontend:
             return "frontend";
         default:
